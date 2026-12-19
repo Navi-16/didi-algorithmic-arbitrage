@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+pyrightconfig.json
+.venv/
+.DS_Store
+*.rar
+*.zip
+*.db
